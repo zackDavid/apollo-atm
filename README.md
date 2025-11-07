@@ -1,4 +1,4 @@
-# moon-bank
+# Apollo ATM's
 This is a standalone model prototype to build a scalable bank system in unity
 
 # Preview
